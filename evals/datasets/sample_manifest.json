@@ -1,0 +1,18 @@
+{
+  "suite": "veritas-conflict-golden-v0",
+  "description": "Schema manifest for multi-document factual contradiction and temporal supersession test cases.",
+  "scenarios": [
+    {
+      "id": "policy-supersession-001",
+      "category": "temporal_supersession",
+      "query": "What is the maximum annual cloud infrastructure reimbursement cap?",
+      "expected_relation": "SUPERSEDES"
+    },
+    {
+      "id": "financial-mismatch-002",
+      "category": "direct_contradiction",
+      "query": "What was the reported Q3 operating margin across the internal audit and investor memo?",
+      "expected_relation": "CONTRADICTS"
+    }
+  ]
+}
