@@ -7,10 +7,13 @@ requires-python = ">=3.12,<3.14"
 dependencies = [
     "alembic>=1.14.0",
     "fastapi>=0.115.0",
+    "fastembed>=0.4.2",
     "pgvector>=0.3.6",
     "psycopg[binary]>=3.2.3",
     "pydantic>=2.10.0",
     "pydantic-settings>=2.6.0",
+    "pypdf>=5.1.0",
+    "python-multipart>=0.0.12",
     "sqlalchemy[asyncio]>=2.0.36",
     "uvicorn[standard]>=0.32.0",
 ]
@@ -34,3 +37,9 @@ line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+
+[tool.uv]
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
