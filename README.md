@@ -127,7 +127,7 @@ Visit `http://localhost:3000` (Frontend) and `http://localhost:8000/api/v1/healt
 ## Engineering Roadmap & Status
 
 - [x] **Phase 0:** Monorepo foundation, PostgreSQL + `pgvector` infrastructure, async FastAPI health gate, Next.js shell, and test harness
-- [ ] **Phase 1:** SHA-256 deduplicated document ingestion, page-preserving chunker, local ONNX indexing, and SQL-native Hybrid RRF search
+- [x] **Phase 1:** SHA-256 deduplicated document ingestion, page-preserving chunker, local ONNX indexing, and SQL-native Hybrid RRF search
 - [ ] **Phase 2:** LangGraph state machine, quote-verified atomic claim extraction, and similarity-pruned contention clustering
 - [ ] **Phase 3:** Authority/temporal weighted synthesis, deterministic citation gate, and interactive split-view Conflict Matrix UI
 - [ ] **Phase 4:** Synthetic conflicting-document evaluation suite (`evals/`) & empirical latency/recall benchmarks
